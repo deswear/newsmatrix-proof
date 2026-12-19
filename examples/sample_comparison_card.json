@@ -1,0 +1,49 @@
+{
+  "synthetic": true,
+  "example_notice": "Bu dosya yalnızca çok ülkeli haber karşılaştırma veri şemasını gösteren SENTETİK bir örnektir; gerçek bir olayı veya haberi temsil etmez.",
+  "methodology_version": "1.0.0",
+  "verified_at_utc": "2026-01-15T12:00:00Z",
+  "topic": {
+    "tr": "[SENTETİK ÖRNEK] Uluslararası Liman Otomasyonu ve Tedarik Zinciri Düzenlemesi",
+    "en": "[SYNTHETIC EXAMPLE] International Port Automation and Supply-Chain Regulation"
+  },
+  "common_facts": [
+    "Üç farklı bölgeden yayımlanan örnek haberlerde yeni düzenlemenin geçiş takvimi olarak 18 aylık süre verilmiştir.",
+    "İlk fazda yalnızca konteyner takip veri standartlarının uyumlaştırılması öngörülmüştür."
+  ],
+  "divergences": [
+    {
+      "perspective": "Avrupa Basını (Sentetik Örnek)",
+      "emphasis": "Çevresel raporlama yükümlülükleri ve veri şeffaflığı kazanımlarını öne çıkarır."
+    },
+    {
+      "perspective": "Asya-Pasifik Basını (Sentetik Örnek)",
+      "emphasis": "Kısa vadeli altyapı dönüşüm maliyetleri ve liman bekleme sürelerine olası etkiyi vurgular."
+    },
+    {
+      "perspective": "Türkiye Basını (Sentetik Örnek)",
+      "emphasis": "Bölgesel transit ticaret koridorları ve ihracatçı firmalar için uyum fırsatlarına odaklanır."
+    }
+  ],
+  "primary_sources": [
+    {
+      "outlet": "Uluslararası Denizcilik Kuruluşu Örnek Bülteni (Sentetik)",
+      "region": "GLOBAL",
+      "published_at_utc": "2026-01-15T08:30:00Z",
+      "reference_type": "official_release"
+    },
+    {
+      "outlet": "Reuters (Sentetik Referans Şeması)",
+      "region": "INTL",
+      "published_at_utc": "2026-01-15T09:15:00Z",
+      "reference_type": "wire_agency"
+    },
+    {
+      "outlet": "Anadolu Ajansı (Sentetik Referans Şeması)",
+      "region": "TR",
+      "published_at_utc": "2026-01-15T10:00:00Z",
+      "reference_type": "wire_agency"
+    }
+  ],
+  "disclaimer": "Bilgilendirme ve şema örneği amaçlıdır; hukuki, finansal veya ticari tavsiye değildir."
+}
